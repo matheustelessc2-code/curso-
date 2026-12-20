@@ -1,0 +1,8 @@
+{
+  "name": "Curso de Animações",
+  "description": "Aprenda a criar animações incríveis e transforme suas ideias em vídeos animados.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
